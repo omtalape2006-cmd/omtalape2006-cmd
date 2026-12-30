@@ -31,5 +31,4 @@ I'm building an RTK base station on a Raspberry Pi 5 with a u-blox ZED-F9P recei
 - **Languages and web:** Python, JavaScript, Node.js, Flask, Git
 
 ## Contact
-8177928373
 [LinkedIn](https://www.linkedin.com/in/om-talape-009918289/)
